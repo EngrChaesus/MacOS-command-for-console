@@ -1,0 +1,9 @@
+#to enter in the console type this command in the terminal
+ls /dev/*usb*
+#copy the /dev/tty.usbserial-##########
+screen /dev/tty.usbserial-######### (baud rate)
+#for the fortinet input 9600
+#for the cisco switch nothing to input
+
+#to quit the terminal press command q
+
